@@ -19,7 +19,7 @@ Canonical files: `resources/js/layouts/main-layout.tsx`, `resources/js/layouts/h
 ## Hard Rules
 
 - Every page renders inside exactly one principal layout; never render a bare page.
-- `MainLayout` provides exactly two regions: `<main className="flex-1">{children}</main>` (page slot) and `<MainFooter />`.
+- `MainLayout` provides exactly two regions: `<main className="flex-1">{children}</main>` (page slot) and `<MainFooter />`, plus an optional `header` slot that only `HeaderLayout` uses.
 - `HeaderLayout` adds the header/nav and composes `MainLayout`; it must not duplicate the page slot or the footer.
 - `MainFooter` is defined once and rendered only from `MainLayout`; pages never render their own footer.
 - Pages without navigation (login, register, password reset, error, legal) use `MainLayout`.
